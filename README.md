@@ -1,4 +1,4 @@
-ake News Detection using Naive Bayes
+Fake News Detection using Naive Bayes
 
 A machine learning project that classifies news articles as fake or not fake, using a Multinomial Naive Bayes model on word counts.
 
